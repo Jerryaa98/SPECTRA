@@ -1,0 +1,35 @@
+# data & artifacts (never commit)
+datasets/
+logs/
+sbatch_logs/
+figures/tsne_data/
+paper_pdf/
+*.npy
+*.pth
+*.ckpt
+*.sqsh
+*.tar.gz
+*.wav
+*.flac
+
+# pengi is a documented dependency, not vendored here
+pengi/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# latex build
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# os
+.DS_Store
