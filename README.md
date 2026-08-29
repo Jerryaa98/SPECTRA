@@ -1,8 +1,15 @@
-# SPECTRA
+<div align="center">
 
-**Subspace-Preserving Embedding Calibration, Transport, and Replay for Fully Few-Shot Class-Incremental Audio Classification**
 
-SPECTRA tackles **Fully Few-Shot Class-Incremental Audio Classification (FFCAC)** — recognising new sound classes from only a handful of labelled examples per session, without forgetting old classes and without any large base dataset. It builds on the frozen audio–language pipeline of [TAPE](https://github.com/YvoGao/TAPE) and adds three components:
+<h3>SPECTRA: Subspace-Preserving Embedding Calibration, Transport, and Replay for Fully Few-Shot Class-Incremental Audio Classification</h3>
+
+[![arXiv](https://img.shields.io/badge/Paper-arXiv-red.svg)](https://arxiv.org/pdf/2608.25054)
+
+</div>
+
+![method](images/spectra.png)
+
+SPECTRA tackles **Fully Few-Shot Class-Incremental Audio Classification (FFCAC)** — recognising new sound classes from only a handful of labelled examples per session, without forgetting old classes and without any large base dataset. SPECTRA has 3 main componenets:
 
 1. **Embedding adapter** — a lightweight trainable residual-FFN block that calibrates the frozen ALM embeddings to the task.
 2. **Subspace feature replay** — an exemplar-free anti-forgetting scheme that rehearses old classes by sampling from the low-rank SVD subspace of their stored support features (no raw audio retained).
